@@ -18,7 +18,7 @@
 
 - 结果说明参考旬报
 
-- 生成报告,  请求地址：word/data/build
+- 生成预览,  请求地址：word/preview
 - 请求内容
 
 ```
@@ -39,4 +39,21 @@
 ```
 
 
-### 响应说明 data参考报告， type为数据类型， 1为旬报
+- 响应内容
+
+```
+{
+    "number": 2,
+    "previewUrl": "http://39.107.249.190:8000/doc/9.htm",
+    "docUrl": "http://39.107.249.190:8000/doc/9.docx",
+    "id": 9,
+    "type": 1,
+    "status": 0
+}
+```
+
+- 发布， 进行word发布
+- 发布接口: word/publish?id=7
+
+- 发布的列表
+- 请求接口：word/list
