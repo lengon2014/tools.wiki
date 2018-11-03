@@ -44,8 +44,8 @@
 ```
 {
     "number": 2,
-    "previewUrl": "http://39.107.249.190:8000/doc/9.htm",
-    "docUrl": "http://39.107.249.190:8000/doc/9.docx",
+    "previewUrl": "http://xxx/doc/9.htm",
+    "docUrl": "http://xxx/doc/9.docx",
     "id": 9,
     "type": 1,
     "status": 0
